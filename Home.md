@@ -2,10 +2,6 @@ Welcome to the munin-dht-plugin wiki!
 
 munin-dht-plugin is Munin plugin for reading temperature and humidity from DHT modules. DHT11, DHT22, AM2302. Uses dhtreader python library.
 
-Example graph
-
-![Example graph](http://ra100.github.io/munin-dht-plugin/images/dht_11_4-day.png)
-
 requires <a href="https://github.com/adafruit/Adafruit-Raspberry-Pi-Python-Code/tree/master/Adafruit_DHT_Driver_Python">Adafruit_DHT_Driver_Python</a>
 
 based on
@@ -13,6 +9,8 @@ based on
 <a href="https://github.com/agx/munin-dht">https://github.com/agx/munin-dht</a>
 
 Graph displays temperature, humidity and calculated dew point.
+
+![Example graph](http://ra100.github.io/munin-dht-plugin/images/dht_11_4-day.png)
 
 USAGE
 

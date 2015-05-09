@@ -12,7 +12,7 @@ based on
 <a href="https://github.com/gajdipajti/munin-rpi-temp">https://github.com/gajdipajti/munin-rpi-temp</a>
 <a href="https://github.com/agx/munin-dht">https://github.com/agx/munin-dht</a>
 
-Graph displays temperature, humidity and calucaled dew point.
+Graph displays temperature, humidity and calculated dew point.
 
 USAGE
 
